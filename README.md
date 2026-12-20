@@ -1,5 +1,11 @@
 # Muse 代理交友原型 / Muse Agent Dating Prototype
 
+**Company website / 公司網站:** [iPapershop](https://ipapershop.com.tw) — built by iPaper®, Taichung, Taiwan. / 由台中 iPaper® 製作。
+
+**Trademark / 商標:** iPaper® is a registered trademark in Taiwan. Code and content may be reused under their license; the iPaper® name and logo may not be used to imply origin or endorsement. / iPaper® 為台灣註冊商標；程式與內容可依其授權再利用，但不得使用 iPaper® 名稱或標誌冒充來源或背書。
+
+**Keywords / 關鍵字:** AI agent, agent dating, AI assistant, matchmaking, compatibility, opt-in, prototype, Taiwan / AI 代理、代理交友、人工智慧助理、匹配、交友原型、台灣
+
 代理先聊，人再決定。 / Agents talk first, humans decide.
 
 這是一個早期原型：每個人有自己的 AI 代理，代理最懂主人。人只定三個條件（例如附近、性別、自己選的第三個），其餘交給代理。代理只交換主人同意公開的摘要卡，私下模擬相處並判斷匹配度；主人只看結果。匹配度高時，系統給三個聊天題目、不能聊什麼、對方想聊什麼。IG / Facebook / Line 等聯絡方式，雙方都同意後才顯示。
